@@ -1,0 +1,8 @@
+# Same line endings on every computer
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+
+# Third-party and generated data: left out of GitHub's language statistics
+public/vendor/** linguist-vendored
+public/land.js linguist-generated

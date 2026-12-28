@@ -1,0 +1,15 @@
+{
+  "name": "wonderverse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Explore the seven wonders in 3D and real 360 photos, then plan the trip.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env server/index.js",
+    "test:api": "node --disable-warning=ExperimentalWarning --test test/api.test.js",
+    "test:e2e": "playwright test",
+    "test": "npm run test:api && npm run test:e2e"
+  },
+  "devDependencies": { "@playwright/test": "^1.49.0" }
+}
