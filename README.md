@@ -1,5 +1,7 @@
 # WONDERVERSE
 
+**[🌐 Live Demo — Explore WonderVerse](https://wonderverse-nej0.onrender.com)**
+
 **Explore the seven wonders of the world on a live 3D globe, stand inside real panoramic photographs, then plan the trip.**
 
 WonderVerse is a travel and exploration platform that runs in the browser. Visitors discover each wonder through real photography, guided stops and walkable 3D scenes. Travellers turn that interest into a bucket list, an itinerary and a booking enquiry. Staff run the whole site from a built-in admin dashboard.
